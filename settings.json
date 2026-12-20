@@ -1,0 +1,23 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "xprotocol",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 51730,
+            "sshOptions": {
+                "port": 22
+            },
+            "driver": "MySQL",
+            "database": "demo",
+            "username": "root",
+            "group": "localhost",
+            "connectionTimeout": 30,
+            "name": "MySQL Local"
+        }
+    ]
+}
